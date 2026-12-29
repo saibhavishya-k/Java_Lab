@@ -6,7 +6,7 @@ public class simple_interest {
     double Principle = Myobj.nextDouble();
     System.out.println("Enter the rate value:");
     double Rate = Myobj.nextDouble();
-    System.out.println("Enter the time in seconds");
+    System.out.println("Enter the time");
     int Time = Myobj.nextInt();
     double Simple_Interest = (Principle*Time*Rate)/100;
     System.out.println("Simple Interest is :" + Simple_Interest);
